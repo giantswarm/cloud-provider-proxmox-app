@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update carvel-dev/vendir to v0.47.0 (giantswarm/cloud-provider-proxmox-app#142)
 - Update architect to v10.17.5 (giantswarm/cloud-provider-proxmox-app#141)
 - Update architect to v10.19.0 (giantswarm/cloud-provider-proxmox-app#147)
 
